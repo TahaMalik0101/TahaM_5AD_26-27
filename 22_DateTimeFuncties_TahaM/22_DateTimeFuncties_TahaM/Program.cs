@@ -18,6 +18,7 @@ namespace _22_DateTimeFuncties_TahaM
             DateTime _datum = DateTime.MinValue;
 
             // Programma
+            Console.WriteLine(_datum);
 
             // Stap 1: Neem de datum van vandaag + toon op het scherm
             _datum = DateTime.Now;
