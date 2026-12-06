@@ -67,8 +67,8 @@ namespace _13_Random_TahaM
                     else if (_keuze == 3)
                     {
                         Console.Clear();
-                        _getal1 = _rdm1.Next();
-                        _getal2 = _rdm1.Next();
+                        _getal1 = _rdm1.Next(500);
+                        _getal2 = _rdm1.Next(100);
 
                         Console.WriteLine($"De twee geallen zijn {_getal1.ToString()} en {_getal2.ToString()}.");
                         Console.Write("\nDruk op enter om terug te keren naar het menu...");
@@ -79,8 +79,8 @@ namespace _13_Random_TahaM
                     else if (_keuze == 4)
                     {
                         Console.Clear();
-                        _getal1 = _rdm1.Next(10,100);
-                        _getal2 = _rdm1.Next(10,100);
+                        _getal1 = _rdm1.Next(10,40);
+                        _getal2 = _rdm1.Next(10,40);
 
                         Console.WriteLine($"De twee geallen zijn {_getal1.ToString()} en {_getal2.ToString()}.");
                         Console.Write("\nDruk op enter om terug te keren naar het menu...");
@@ -94,12 +94,10 @@ namespace _13_Random_TahaM
                         Console.WriteLine("Tot ziens!");
                         Console.Write("\nDruk op enter om af te sluiten...");
 
-                        Console.ReadKey();
-                        Console.Clear();
                     }
                     else
                     {
-                        Console.Clear();
+                        Console.Clear();        
                         Console.Write("U gaf geen correcte getal in\n\nDruk op enter om terug te keren naar het menu...");
 
                         Console.ReadKey();
